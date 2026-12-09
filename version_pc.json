@@ -1,7 +1,9 @@
 {
-  "version_code": 49,
-  "version_name": "0.6.10",
-  "windows_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.10/forgefall-v0.6.10-windows.zip",
-  "linux_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.10/forgefall-v0.6.10-linux.zip",
-  "changelog": "v0.6.10 TEST BUILD: Feel wave \u2014 every gun has weight now. Heavier gun = slower move/accel and a literally wider hitbox (LMG +25% radius). Viewmodel runs on springs: reloads are choreographed, the gun dips when you land, recoil settles with a spring overshoot, sprint carries a lowered ready pose. Swap P9 <-> LMG in TDM and report how it feels."
+  "version_code": 50,
+  "version_name": "0.6.11",
+  "changelog": "Bug-fix release: matches after the first no longer break, Survival/Endless/Zombies/Domination runs end with a proper results screen, effects no longer glitch after quitting to menu, and the stats screen fits the Steam Deck screen.",
+  "windows_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.11/forgefall-v0.6.11-windows.zip",
+  "windows_sha256": "ef6f52dfef6d311db9b3b6bd1ff0bc7129e0e417f82a27270c747344cb45a0cc",
+  "linux_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.11/forgefall-v0.6.11-linux.zip",
+  "linux_sha256": "7e245fe50948d3b7874118e083480367987834ff52a8cf988cea116d33d70df2"
 }
