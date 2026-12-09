@@ -1,6 +1,7 @@
 {
-  "version_code": 49,
-  "version_name": "0.6.10",
-  "apk_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.10/forgefall-v0.6.10-debug.apk",
-  "changelog": "v0.6.10 TEST BUILD: Feel wave \u2014 every gun has weight now. Heavier gun = slower move/accel and a literally wider hitbox (LMG +25% radius). Viewmodel runs on springs: reloads are choreographed, the gun dips when you land, recoil settles with a spring overshoot, sprint carries a lowered ready pose. Swap P9 <-> LMG in TDM and report how it feels."
+  "version_code": 50,
+  "version_name": "0.6.11",
+  "changelog": "Bug-fix release: matches after the first no longer break, Survival/Endless/Zombies/Domination runs end with a proper results screen, effects no longer glitch after quitting to menu, and the stats screen fits the Steam Deck screen.",
+  "apk_url": "https://github.com/vatherty/FORGEFALL/releases/download/v0.6.11/forgefall-v0.6.11-debug.apk",
+  "apk_sha256": "c681fced258e8b36f13e06dc24d089772dfe1072e69cde29a57ee82ccdd0381d"
 }
